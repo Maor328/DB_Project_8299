@@ -105,9 +105,23 @@ Three methods were used. All scripts are in `Stage_A`. Run order after `createTa
 
 | # | Method | Files | Tables |
 |---|--------|-------|--------|
-| 1 | Manual SQL `INSERT` statements | `insertTables.sql` | asset_type, asset_status, ticket_priority, ticket_status |
+| 1 | Manual SQL `INSERT` statements | `ManualInsert/insertTables.sql` (copy also in `Stage_A/insertTables.sql`) | asset_type, asset_status, ticket_priority, ticket_status |
 | 2 | Python program that generates SQL `INSERT` statements | `Programing/generate_people_rooms.py` -> `Programing/insert_people_rooms.sql` | person, student, staff, room |
 | 3 | CSV files imported with `COPY` | `DataImportFiles/generate_csv.py` -> `*.csv`, `DataImportFiles/import_csv.sql` | asset, software_license, license_install, support_ticket, ticket_update |
+
+Screenshots of running each method:
+
+**Method 1 - manual INSERT** (`ManualInsert/insertTables.sql`)
+
+![Method 1](Stage_A/screenshots/method1_manual_insert.jpg)
+
+**Method 2 - Python generated INSERTs** (`Programing/`)
+
+![Method 2](Stage_A/screenshots/method2_python.jpg)
+
+**Method 3 - CSV + COPY** (`DataImportFiles/`)
+
+![Method 3](Stage_A/screenshots/method3_csv_copy.jpg)
 
 The Python programs use fixed random seeds, so the data is the same on every run. Dates are generated consistently (for example, a ticket is never closed before it is opened).
 
