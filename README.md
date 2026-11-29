@@ -150,9 +150,17 @@ Both backups are in `Stage_A/backups`, named `backup_2026-11-29`.
 2. **Command line** (plain SQL, `pg_dump`): `backup_2026-11-29.sql`
    `docker exec postgres-db pg_dump -U admin -d project_db -F p -f /backups/backup_2026-11-29.sql`
 
+Screenshot of the backup files:
+
+![Backup files](Stage_A/screenshots/backup_files.png)
+
 Restore (tested on a new empty database, `restore_test`):
 ```
 docker exec postgres-db psql -U admin -d postgres -c "CREATE DATABASE restore_test;"
 docker exec postgres-db psql -U admin -d restore_test -f /backups/backup_2026-11-29.sql
 ```
 The restore loaded all tables (for example `COPY 20000` for support_ticket and `COPY 25000` for ticket_update).
+
+Screenshot of the restored database `restore_test` (row counts in every table match `project_db`):
+
+![Restore check](Stage_A/screenshots/restore_check.jpg)
