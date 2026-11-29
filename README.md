@@ -63,7 +63,7 @@ erDiagram
 ```
 
 ### DSD (relational schema)
-ERDPlus converted the ERD into this relational schema (image below).
+ERDPlus converted the ERD into this relational schema (image below). The ERDPlus files are `Stage_A/ERD_Stage_A.erdplus` (ERD) and `Stage_A/DSD_Stage_A.erdplus` (DSD); both can be opened with Import in ERDPlus.
 
 ![DSD](Stage_A/screenshots/DSD.png)
 
