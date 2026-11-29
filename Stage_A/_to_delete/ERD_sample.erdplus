@@ -1,0 +1,192 @@
+{
+  "diagramType": 1,
+  "data": {
+    "nodes": [
+      {
+        "id": "7d93a31f-73bf-4633-91aa-07965d3c110b",
+        "type": "Entity",
+        "position": {
+          "x": 640,
+          "y": 140
+        },
+        "data": {
+          "label": "Entity",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false
+      },
+      {
+        "id": "3ad25b86-8e40-4383-bf89-4a486df6179e",
+        "parentId": "7d93a31f-73bf-4633-91aa-07965d3c110b",
+        "type": "Attribute",
+        "position": {
+          "x": -6.429395695523604e-15,
+          "y": -105
+        },
+        "data": {
+          "label": "Attribute",
+          "types": {
+            "Unique": true,
+            "Optional": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": true
+      },
+      {
+        "id": "50300220-271c-490a-b37d-75d42b617978",
+        "type": "Entity",
+        "position": {
+          "x": 800,
+          "y": 122
+        },
+        "data": {
+          "label": "B",
+          "type": "Weak",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "d9b2ff84-855c-498d-aa4c-9d38fdcc4e26",
+        "type": "Relationship",
+        "position": {
+          "x": 720,
+          "y": 131
+        },
+        "data": {
+          "label": "Relationship",
+          "sourceEntityDetails": {
+            "id": "7d93a31f-73bf-4633-91aa-07965d3c110b",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "targetEntityDetails": {
+            "id": "50300220-271c-490a-b37d-75d42b617978",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false
+      },
+      {
+        "id": "25c8467b-a706-4547-9e5c-ebee7c103666",
+        "type": "Entity",
+        "position": {
+          "x": 580,
+          "y": 80
+        },
+        "data": {
+          "label": "C",
+          "type": "Supertype",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "52d2fad7-7e99-4b0d-a3ba-e858cdcf5334",
+        "type": "Entity",
+        "position": {
+          "x": 0,
+          "y": 140
+        },
+        "parentId": "25c8467b-a706-4547-9e5c-ebee7c103666",
+        "data": {
+          "label": "Subtype Entity",
+          "isConnectable": false,
+          "type": "Regular",
+          "parentId": "25c8467b-a706-4547-9e5c-ebee7c103666",
+          "isSelected": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "ef7b81af-0052-4095-b9cd-113494395a9a",
+        "type": "Attribute",
+        "source": "7d93a31f-73bf-4633-91aa-07965d3c110b",
+        "target": "3ad25b86-8e40-4383-bf89-4a486df6179e"
+      },
+      {
+        "id": "d9b2ff84-855c-498d-aa4c-9d38fdcc4e26->7d93a31f-73bf-4633-91aa-07965d3c110b;7d93a31f-73bf-4633-91aa-07965d3c110b->50300220-271c-490a-b37d-75d42b617978",
+        "type": "Relationship",
+        "source": "d9b2ff84-855c-498d-aa4c-9d38fdcc4e26",
+        "target": "7d93a31f-73bf-4633-91aa-07965d3c110b",
+        "data": {
+          "id": "d9b2ff84-855c-498d-aa4c-9d38fdcc4e26->7d93a31f-73bf-4633-91aa-07965d3c110b",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "d9b2ff84-855c-498d-aa4c-9d38fdcc4e26->50300220-271c-490a-b37d-75d42b617978;7d93a31f-73bf-4633-91aa-07965d3c110b->50300220-271c-490a-b37d-75d42b617978",
+        "type": "Relationship",
+        "source": "d9b2ff84-855c-498d-aa4c-9d38fdcc4e26",
+        "target": "50300220-271c-490a-b37d-75d42b617978",
+        "data": {
+          "id": "d9b2ff84-855c-498d-aa4c-9d38fdcc4e26->50300220-271c-490a-b37d-75d42b617978",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "25c8467b-a706-4547-9e5c-ebee7c103666->52d2fad7-7e99-4b0d-a3ba-e858cdcf5334",
+        "type": "Supertype",
+        "source": "25c8467b-a706-4547-9e5c-ebee7c103666",
+        "target": "52d2fad7-7e99-4b0d-a3ba-e858cdcf5334",
+        "data": {
+          "label": "Subtype Entity",
+          "isConnectable": false,
+          "type": "Regular",
+          "parentId": "25c8467b-a706-4547-9e5c-ebee7c103666",
+          "isSelected": true
+        }
+      }
+    ],
+    "viewport": {
+      "x": -4,
+      "y": 109,
+      "zoom": 1
+    }
+  },
+  "name": "ERD_Stage_A",
+  "folder": {
+    "name": "Diagrams",
+    "folderType": 1,
+    "depth": 0,
+    "id": 506482
+  },
+  "id": 755832,
+  "updatedAtTimestamp": 1795967196
+}
